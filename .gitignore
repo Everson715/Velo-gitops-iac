@@ -1,0 +1,42 @@
+# Terraform / OpenTofu
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Kubernetes & Helm
+kubeconfig
+*.kubeconfig
+charts/*.tgz
+*.rendered.yaml
+
+# Secrets & Environment (nenhum segredo em texto puro no repositório)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.age
+!*.sops.yaml
+!*.sealed.yaml
+
+# Trivy & Security Reports locais
+trivy-report.*
+*.sarif
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
